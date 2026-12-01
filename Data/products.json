@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Classic Brown Belt",   "price": 2500, "image": "images/belt1.1.jpg",   "category": "Belt" },
+  { "id": 2, "name": "Black Formal Belt",    "price": 3200, "image": "images/belt2.jpg",   "category": "Belt" },
+  { "id": 3, "name": "Braided Leather Belt", "price": 4500, "image": "images/belt3.jpg",   "category": "Belt" },
+  { "id": 4, "name": "Slim Card Wallet",     "price": 1800, "image": "images/wallet1.jpg", "category": "Wallet" },
+  { "id": 5, "name": "Bifold Wallet",        "price": 2800, "image": "images/wallet2.jpg", "category": "Wallet" },
+  { "id": 6, "name": "Long Zip Wallet",      "price": 3500, "image": "images/wallet3.jpg", "category": "Wallet" }
+]

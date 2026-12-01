@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeatherHub - Genuine Leather Belts & Wallets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">👜 LeatherHub</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#cart">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <p class="tagline">Handcrafted • Genuine Leather</p>
+    <h1>Made to Last a Lifetime</h1>
+    <p>Premium leather belts and wallets, crafted with care.</p>
+    <a href="#shop" class="btn">Shop Collection</a>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="section" id="shop">
+    <h2>Our Collection</h2>
+
+    <div class="filters">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Belt">Belts</button>
+      <button class="filter-btn" data-category="Wallet">Wallets</button>
+    </div>
+
+    <div class="product-grid" id="product-list">
+      <p class="loading">Loading products...</p>
+    </div>
+  </section>
+
+  <!-- ===== CART ===== -->
+  <section class="section cart" id="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items">
+      <li class="empty">Your cart is empty.</li>
+    </ul>
+    <p class="total">Total: Rs. <span id="cart-total">0</span></p>
+  </section>
+
+  <!-- ===== CHECKOUT ===== -->
+  <section class="section" id="checkout">
+    <h2>Checkout</h2>
+    <form id="order-form">
+      <input type="text"  id="customer-name"    placeholder="Your Name" required>
+      <input type="tel"   id="customer-phone"   placeholder="Phone Number" required>
+      <textarea           id="customer-address" placeholder="Delivery Address" required></textarea>
+      <button type="submit" class="btn" id="order-btn">Place Order</button>
+    </form>
+    <p id="order-message"></p>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2026 LeatherHub · Genuine Leather from Kohat</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
