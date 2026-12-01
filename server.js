@@ -17,12 +17,12 @@ const hasRedis = process.env.UPSTASH_REDIS_REST_URL || process.env.KV_REST_API_U
 const redis = hasRedis ? Redis.fromEnv() : null;
 
 async function getOrders() {
-  if (redis) return (await redis.get('orders')) || [];
+  if (redis) return (await redis.get('leather-orders')) || [];
   return JSON.parse(fs.readFileSync(ORDERS_FILE, 'utf-8'));
 }
 
 async function saveOrders(orders) {
-  if (redis) await redis.set('orders', orders);
+  if (redis) await redis.set('leather-orders', orders);
   else fs.writeFileSync(ORDERS_FILE, JSON.stringify(orders, null, 2));
 }
 
